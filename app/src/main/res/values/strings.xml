@@ -1,4 +1,9 @@
 <resources>
     <string name="app_name">CronoApp</string>
     <string name="add_view">Add View</string>
+    <string name="edit_cronometro">Editar Cronómetro</string>
+
+
+
+    <!-- <string name="add_view">Añadir Cronometro</string> -->
 </resources>
